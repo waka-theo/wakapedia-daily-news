@@ -1,11 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://www.zdnet.fr/actualites/zd-tech-la-menace-invisible-des-agents-ia-en-entreprise-et-90-des-organisations-sont-concernees-498192.htm#xtor=RSS-1",
-      "title": "La menace invisible des agents IA en entreprise",
-      "date_used": "2026-07-30T08:40:18.068509"
-    },
-    {
       "url": "https://www.zdnet.fr/actualites/lue-lance-la-construction-de-sept-gigafactories-dia-avec-un-soutien-de-10-milliards-deuros-499178.htm#xtor=RSS-1",
       "title": "L'UE lance sept gigafactories d'IA avec 10 Md€",
       "date_used": "2026-07-31T09:11:33.387611"
@@ -449,6 +444,11 @@
       "url": "https://www.infoq.com/news/2026/11/uber-agent-spend-steady/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "title": "Meta rend l'approbation automatique des revues de code plus courante",
       "date_used": "2026-11-27T17:16:38.519279"
+    },
+    {
+      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+      "title": "Anthropic retarde l'entraînement de son modèle IA",
+      "date_used": "2026-11-30T19:59:34.643779"
     }
   ]
 }

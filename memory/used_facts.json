@@ -1,11 +1,6 @@
 {
   "facts": [
     {
-      "summary": "Knight Capital Group trading glitch 2012",
-      "full": "En 2012, une erreur de logiciel chez Knight Capital Group a causé une perte de 440 millions de dollars en seulement 45 minutes. Un technicien avait oublié de copier le nouveau code sur un serveur, ce qui a entraîné une série de transactions erronées. Cette situation a presque conduit la société à la faillite, soulignant l'impact dévastateur que peut avoir un bug dans le secteur financier.",
-      "date_used": "2026-04-03T07:21:27.135906"
-    },
-    {
       "summary": "Google+ failure social media",
       "full": "Google+, le réseau social lancé par Google en 2011, est souvent cité comme un échec retentissant. Malgré des investissements massifs et des fonctionnalités innovantes, il n'a jamais réussi à attirer un nombre suffisant d'utilisateurs, se heurtant à une concurrence féroce de la part de Facebook et d'autres plateformes. En 2019, Google a annoncé la fermeture de Google+ en raison de son incapacité à gagner en popularité et de problèmes de sécurité.",
       "date_used": "2026-04-06T07:56:44.362710"
@@ -530,6 +525,12 @@
       "full": "Le 19 novembre 2007, Amazon a lancé le Kindle, un lecteur de livres électroniques qui a révolutionné la manière dont les gens lisent et achètent des livres. Avec son écran à encre électronique et sa capacité à stocker des milliers de livres, le Kindle a ouvert la voie à l'essor des livres numériques et a transformé l'industrie de l'édition.",
       "category": "inventions",
       "date_used": "2026-11-25T17:50:59.679950"
+    },
+    {
+      "summary": "IBM 7090 Delivered",
+      "full": "Le 30 novembre 1960, IBM a livré l'IBM 7090, un ordinateur à transistor qui a marqué un tournant dans l'informatique. Il était capable de traiter des calculs complexes plus rapidement et efficacement que ses prédécesseurs à tubes à vide, ouvrant la voie à une nouvelle ère de puissance de calcul.",
+      "category": "pioneers",
+      "date_used": "2026-11-30T20:00:01.999579"
     }
   ]
 }
