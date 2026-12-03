@@ -1,11 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://www.zdnet.fr/actualites/la-taille-de-vos-fichiers-de-telechargement-windows-ne-cesse-daugmenter-et-cest-a-cause-de-lia-voici-pourquoi-cest-important-499242.htm#xtor=RSS-1",
-      "title": "L'IA augmente la taille des fichiers Windows",
-      "date_used": "2026-08-03T09:59:21.284916"
-    },
-    {
       "url": "https://venturebeat.com/orchestration/asanas-ai-agents-share-memory-across-your-company-but-not-your-secrets",
       "title": "Asana's AI agents share memory across your company — but not your secrets",
       "date_used": "2026-08-04T08:48:55.306820"
@@ -449,6 +444,11 @@
       "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
       "title": "Claude disponible sur Apple Watch",
       "date_used": "2026-12-02T04:03:59.034498"
+    },
+    {
+      "url": "https://www.zdnet.fr/actualites/tesla-discute-avec-intel-pour-fabriquer-ses-puces-dia-si-terafab-prend-du-retard-509182.htm#xtor=RSS-1",
+      "title": "Tesla discute avec Intel pour fabriquer ses puces d'IA",
+      "date_used": "2026-12-03T08:44:43.397473"
     }
   ]
 }

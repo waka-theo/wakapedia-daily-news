@@ -1,11 +1,6 @@
 {
   "facts": [
     {
-      "summary": "Open Source evolution 2026 AI",
-      "full": "En 2026, l'open source connaît une évolution spectaculaire, propulsée par l'intelligence artificielle. Cette croissance est marquée par des défis de gouvernance et la nécessité de maintenir des logiciels open source, devenant cruciaux dans un paysage technologique en rapide mutation.",
-      "date_used": "2026-04-07T07:43:58.770405"
-    },
-    {
       "summary": "ordinateur infecté vendu 1,2 million d'euros",
       "full": "En 2019, un ordinateur infecté par des virus a été vendu aux enchères pour la somme incroyable de 1,2 million d'euros. Cet ordinateur, bien que contaminé, était considéré comme un objet de collection en raison de son histoire unique et de son impact sur la cybersécurité.",
       "date_used": "2026-04-09T07:49:55.331936"
@@ -532,6 +527,12 @@
       "full": "Le 29 novembre 1974, l'Altair 8800, considéré comme le premier micro-ordinateur commercial, a été présenté dans le magazine Popular Electronics. Cet événement a marqué le début de l'ère des ordinateurs personnels et a inspiré de nombreux passionnés à se lancer dans la programmation et le développement de logiciels.",
       "category": "pioneers",
       "date_used": "2026-12-02T04:04:22.443839"
+    },
+    {
+      "summary": "Project Gutenberg launched",
+      "full": "Le 1er décembre 1971, le projet Gutenberg a été lancé par Michael S. Hart. Ce projet a pour but de rendre les livres électroniques accessibles à tous, en numérisant des œuvres littéraires du domaine public. Aujourd'hui, il est considéré comme l'une des plus anciennes et des plus grandes bibliothèques numériques au monde, offrant des milliers de livres gratuitement.",
+      "category": "inventions",
+      "date_used": "2026-12-03T08:45:10.457577"
     }
   ]
 }
