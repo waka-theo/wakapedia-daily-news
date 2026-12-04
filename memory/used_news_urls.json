@@ -1,11 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://venturebeat.com/orchestration/asanas-ai-agents-share-memory-across-your-company-but-not-your-secrets",
-      "title": "Asana's AI agents share memory across your company — but not your secrets",
-      "date_used": "2026-08-04T08:48:55.306820"
-    },
-    {
       "url": "https://www.zdnet.fr/actualites/bug-bounty-microsoft-verse-20-millions-de-dollars-un-record-dope-par-lia-499302.htm#xtor=RSS-1",
       "title": "Bug bounty : Microsoft verse 20 millions de dollars, un record dopé par l’IA",
       "date_used": "2026-08-05T08:46:44.339475"
@@ -449,6 +444,11 @@
       "url": "https://www.zdnet.fr/actualites/tesla-discute-avec-intel-pour-fabriquer-ses-puces-dia-si-terafab-prend-du-retard-509182.htm#xtor=RSS-1",
       "title": "Tesla discute avec Intel pour fabriquer ses puces d'IA",
       "date_used": "2026-12-03T08:44:43.397473"
+    },
+    {
+      "url": "https://www.lemondeinformatique.fr/donnees-ia/ia-agentique-salesforce-veut-garder-la-main-sur-les-processus-metiers",
+      "title": "IA agentique : Salesforce veut garder la main sur les processus métiers",
+      "date_used": "2026-12-04T15:42:46.904896"
     }
   ]
 }

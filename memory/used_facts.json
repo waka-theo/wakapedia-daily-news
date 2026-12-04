@@ -1,11 +1,6 @@
 {
   "facts": [
     {
-      "summary": "ordinateur infecté vendu 1,2 million d'euros",
-      "full": "En 2019, un ordinateur infecté par des virus a été vendu aux enchères pour la somme incroyable de 1,2 million d'euros. Cet ordinateur, bien que contaminé, était considéré comme un objet de collection en raison de son histoire unique et de son impact sur la cybersécurité.",
-      "date_used": "2026-04-09T07:49:55.331936"
-    },
-    {
       "summary": "record mondial processeur quantique 6100 qubits",
       "full": "Des physiciens du California Institute of Technology ont établi un record mondial en construisant un processeur quantique de 6 100 qubits, une avancée considérée comme historique dans le domaine de l'informatique quantique.",
       "date_used": "2026-04-17T08:01:37.891695"
@@ -533,6 +528,12 @@
       "full": "Le 1er décembre 1971, le projet Gutenberg a été lancé par Michael S. Hart. Ce projet a pour but de rendre les livres électroniques accessibles à tous, en numérisant des œuvres littéraires du domaine public. Aujourd'hui, il est considéré comme l'une des plus anciennes et des plus grandes bibliothèques numériques au monde, offrant des milliers de livres gratuitement.",
       "category": "inventions",
       "date_used": "2026-12-03T08:45:10.457577"
+    },
+    {
+      "summary": "Goner Worm Hits Internet",
+      "full": "Le 4 décembre 2005, le ver Goner a frappé Internet, se propageant via les e-mails et causant des dommages considérables. Ce ver était particulièrement redouté car il exploitait les failles de sécurité des systèmes d'exploitation Windows et pouvait désactiver les logiciels antivirus. Son apparition a mis en lumière l'importance de la cybersécurité et la nécessité de protéger les systèmes contre de telles menaces.",
+      "category": "security",
+      "date_used": "2026-12-04T15:43:08.865833"
     }
   ]
 }
