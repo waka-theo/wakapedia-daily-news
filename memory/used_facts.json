@@ -1,11 +1,6 @@
 {
   "facts": [
     {
-      "summary": "record mondial processeur quantique 6100 qubits",
-      "full": "Des physiciens du California Institute of Technology ont établi un record mondial en construisant un processeur quantique de 6 100 qubits, une avancée considérée comme historique dans le domaine de l'informatique quantique.",
-      "date_used": "2026-04-17T08:01:37.891695"
-    },
-    {
       "summary": "robot résolvant Rubik's Cube record",
       "full": "Un robot a récemment établi un nouveau record en résolvant un Rubik's Cube en seulement 0,1 seconde. Ce record a été réalisé par un robot conçu par des étudiants de l'université de Purdue, démontrant des avancées impressionnantes dans la robotique et l'intelligence artificielle.",
       "date_used": "2026-04-22T08:01:26.574841"
@@ -534,6 +529,12 @@
       "full": "Le 4 décembre 2005, le ver Goner a frappé Internet, se propageant via les e-mails et causant des dommages considérables. Ce ver était particulièrement redouté car il exploitait les failles de sécurité des systèmes d'exploitation Windows et pouvait désactiver les logiciels antivirus. Son apparition a mis en lumière l'importance de la cybersécurité et la nécessité de protéger les systèmes contre de telles menaces.",
       "category": "security",
       "date_used": "2026-12-04T15:43:08.865833"
+    },
+    {
+      "summary": "Apple Sues over QuickTime",
+      "full": "Le 6 décembre 1999, Apple a intenté une action en justice contre le développeur de logiciels de lecture multimédia, claiming que son produit QuickTime avait été copié par d'autres entreprises. Cette affaire a été significative dans le domaine des droits d'auteur et des brevets dans l'industrie technologique, soulignant les tensions entre innovation et protection de la propriété intellectuelle.",
+      "category": "security",
+      "date_used": "2026-12-07T20:33:52.514806"
     }
   ]
 }

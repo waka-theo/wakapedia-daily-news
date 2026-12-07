@@ -1,11 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://www.zdnet.fr/actualites/bug-bounty-microsoft-verse-20-millions-de-dollars-un-record-dope-par-lia-499302.htm#xtor=RSS-1",
-      "title": "Bug bounty : Microsoft verse 20 millions de dollars, un record dopé par l’IA",
-      "date_used": "2026-08-05T08:46:44.339475"
-    },
-    {
       "url": "https://www.zdnet.fr/actualites/meta-entre-dans-la-course-aux-agents-de-programmation-avec-muse-code-499356.htm#xtor=RSS-1",
       "title": "Meta lance Muse Code, un agent de programmation",
       "date_used": "2026-08-06T08:47:44.359043"
@@ -449,6 +444,11 @@
       "url": "https://www.lemondeinformatique.fr/donnees-ia/ia-agentique-salesforce-veut-garder-la-main-sur-les-processus-metiers",
       "title": "IA agentique : Salesforce veut garder la main sur les processus métiers",
       "date_used": "2026-12-04T15:42:46.904896"
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "title": "Nvidia, Microsoft et OpenAI unissent leurs forces pour connecter des agents IA",
+      "date_used": "2026-12-07T20:33:23.981494"
     }
   ]
 }
