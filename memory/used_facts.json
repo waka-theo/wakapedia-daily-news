@@ -1,11 +1,6 @@
 {
   "facts": [
     {
-      "summary": "robot résolvant Rubik's Cube record",
-      "full": "Un robot a récemment établi un nouveau record en résolvant un Rubik's Cube en seulement 0,1 seconde. Ce record a été réalisé par un robot conçu par des étudiants de l'université de Purdue, démontrant des avancées impressionnantes dans la robotique et l'intelligence artificielle.",
-      "date_used": "2026-04-22T08:01:26.574841"
-    },
-    {
       "summary": "calcul de 68800 milliards de décimales de Pi",
       "full": "Des chercheurs suisses ont réussi à calculer 68 800 milliards de décimales de Pi, un chiffre difficilement concevable. Pour illustrer l'absurdité de ce nombre, imaginez que les chercheurs ont stocké ces décimales sur des disques durs, nécessitant une capacité de stockage colossale.",
       "date_used": "2026-04-24T08:16:34.668233"
@@ -535,6 +530,12 @@
       "full": "Le 6 décembre 1999, Apple a intenté une action en justice contre le développeur de logiciels de lecture multimédia, claiming que son produit QuickTime avait été copié par d'autres entreprises. Cette affaire a été significative dans le domaine des droits d'auteur et des brevets dans l'industrie technologique, soulignant les tensions entre innovation et protection de la propriété intellectuelle.",
       "category": "security",
       "date_used": "2026-12-07T20:33:52.514806"
+    },
+    {
+      "summary": "The Byte Shop Opens December 8 1976",
+      "full": "Le 8 décembre 1976, The Byte Shop, considéré comme le premier magasin de vente au détail d'ordinateurs personnels, a ouvert ses portes à Mountain View, en Californie. Ce magasin a joué un rôle crucial dans la popularisation des ordinateurs personnels, en offrant des kits d'assemblage pour des machines comme l'Apple I, contribuant ainsi à l'essor de l'industrie informatique.",
+      "category": "pioneers",
+      "date_used": "2026-12-08T19:21:42.270767"
     }
   ]
 }
