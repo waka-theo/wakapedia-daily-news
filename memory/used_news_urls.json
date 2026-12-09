@@ -1,11 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://www.zdnet.fr/actualites/les-geants-de-la-tech-sengagent-sur-plus-de-1-000-milliards-de-dollars-de-loyers-pour-soutenir-la-course-a-lia-499408.htm#xtor=RSS-1",
-      "title": "Les géants de la tech s'engagent sur 1 000 milliards $ pour l'IA",
-      "date_used": "2026-08-07T07:26:53.249997"
-    },
-    {
       "url": "https://techcrunch.com/2026/08/09/anthropic-is-turning-claude-codes-auto-mode-on-by-default/",
       "title": "Claude Code passe en mode auto par défaut",
       "date_used": "2026-08-10T07:54:28.835249"
@@ -449,6 +444,11 @@
       "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
       "title": "Canva lance Cora, un nouvel assistant IA",
       "date_used": "2026-12-08T19:21:16.186377"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "title": "World Mechanics lève 30 millions $ pour l'IA des robots",
+      "date_used": "2026-12-09T22:08:31.993802"
     }
   ]
 }
