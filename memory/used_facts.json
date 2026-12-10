@@ -1,11 +1,6 @@
 {
   "facts": [
     {
-      "summary": "calcul de 68800 milliards de décimales de Pi",
-      "full": "Des chercheurs suisses ont réussi à calculer 68 800 milliards de décimales de Pi, un chiffre difficilement concevable. Pour illustrer l'absurdité de ce nombre, imaginez que les chercheurs ont stocké ces décimales sur des disques durs, nécessitant une capacité de stockage colossale.",
-      "date_used": "2026-04-24T08:16:34.668233"
-    },
-    {
       "summary": "mot de passe 00000000 missiles nucléaires",
       "full": "Le mot de passe des ordinateurs chargés de contrôler les missiles nucléaires de l'armée américaine pendant des années était 00000000. Cette anecdote souligne les failles de sécurité qui ont pu exister dans des systèmes aussi critiques.",
       "date_used": "2026-04-30T08:32:14.999173"
@@ -536,6 +531,12 @@
       "full": "Le 8 décembre 1976, The Byte Shop, considéré comme le premier magasin de vente au détail d'ordinateurs personnels, a ouvert ses portes à Mountain View, en Californie. Ce magasin a joué un rôle crucial dans la popularisation des ordinateurs personnels, en offrant des kits d'assemblage pour des machines comme l'Apple I, contribuant ainsi à l'essor de l'industrie informatique.",
       "category": "pioneers",
       "date_used": "2026-12-08T19:21:42.270767"
+    },
+    {
+      "summary": "Douglas Englebart Demos the Mouse",
+      "full": "Le 9 décembre 1968, Douglas Engelbart a présenté le premier prototype de souris lors d'une démonstration à San Francisco. Cette invention révolutionnaire a marqué le début d'une nouvelle ère dans l'interaction homme-machine, rendant l'utilisation des ordinateurs beaucoup plus intuitive et accessible.",
+      "category": "inventions",
+      "date_used": "2026-12-10T23:47:27.151889"
     }
   ]
 }
