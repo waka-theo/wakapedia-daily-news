@@ -1,11 +1,6 @@
 {
   "facts": [
     {
-      "summary": "mot de passe 00000000 missiles nucléaires",
-      "full": "Le mot de passe des ordinateurs chargés de contrôler les missiles nucléaires de l'armée américaine pendant des années était 00000000. Cette anecdote souligne les failles de sécurité qui ont pu exister dans des systèmes aussi critiques.",
-      "date_used": "2026-04-30T08:32:14.999173"
-    },
-    {
       "summary": "Microsoft anecdotes",
       "full": "Microsoft a été fondée en 1975 par Bill Gates et Paul Allen, mais peu de gens savent que le nom de la société est une contraction de \"microcomputer software\". De plus, lors du lancement de Windows 1.0 en 1985, Microsoft a dû faire face à des critiques sévères, notamment de la part de Steve Jobs, qui a qualifié le système d'exploitation de \"copie\" de Mac OS. Malgré cela, Windows est devenu le système d'exploitation le plus utilisé au monde.",
       "date_used": "2026-05-11T09:55:25.515008"
@@ -537,6 +532,12 @@
       "full": "Le 9 décembre 1968, Douglas Engelbart a présenté le premier prototype de souris lors d'une démonstration à San Francisco. Cette invention révolutionnaire a marqué le début d'une nouvelle ère dans l'interaction homme-machine, rendant l'utilisation des ordinateurs beaucoup plus intuitive et accessible.",
       "category": "inventions",
       "date_used": "2026-12-10T23:47:27.151889"
+    },
+    {
+      "summary": "initial ARPANet completed 1969",
+      "full": "Le 5 décembre 1969, le premier réseau ARPANet a été complété, marquant le début de l'Internet tel que nous le connaissons aujourd'hui. Ce réseau, développé par l'Advanced Research Projects Agency (ARPA) des États-Unis, a permis la communication entre plusieurs ordinateurs et a jeté les bases des technologies de réseau modernes.",
+      "category": "inventions",
+      "date_used": "2026-12-12T00:14:05.703724"
     }
   ]
 }
