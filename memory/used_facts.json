@@ -1,11 +1,6 @@
 {
   "facts": [
     {
-      "summary": "Microsoft anecdotes",
-      "full": "Microsoft a été fondée en 1975 par Bill Gates et Paul Allen, mais peu de gens savent que le nom de la société est une contraction de \"microcomputer software\". De plus, lors du lancement de Windows 1.0 en 1985, Microsoft a dû faire face à des critiques sévères, notamment de la part de Steve Jobs, qui a qualifié le système d'exploitation de \"copie\" de Mac OS. Malgré cela, Windows est devenu le système d'exploitation le plus utilisé au monde.",
-      "date_used": "2026-05-11T09:55:25.515008"
-    },
-    {
       "summary": "Konrad Zuse first programmable computer Z-3",
       "full": "Konrad Zuse, un ingénieur allemand, a créé le Z-3 en 1941, considéré comme le premier ordinateur programmable au monde. Cet appareil révolutionnaire utilisait des relais électromécaniques pour exécuter des calculs complexes, posant ainsi les bases de l'informatique moderne.",
       "category": "pioneers",
@@ -538,6 +533,12 @@
       "full": "Le 5 décembre 1969, le premier réseau ARPANet a été complété, marquant le début de l'Internet tel que nous le connaissons aujourd'hui. Ce réseau, développé par l'Advanced Research Projects Agency (ARPA) des États-Unis, a permis la communication entre plusieurs ordinateurs et a jeté les bases des technologies de réseau modernes.",
       "category": "inventions",
       "date_used": "2026-12-12T00:14:05.703724"
+    },
+    {
+      "summary": "iD Software Releases DOOM",
+      "full": "Le 10 décembre 1993, iD Software a publié DOOM, un jeu vidéo qui a révolutionné le genre des jeux de tir à la première personne. Avec ses graphismes en 3D et son gameplay immersif, DOOM a non seulement redéfini les standards du jeu vidéo, mais a également popularisé le concept de jeu en réseau, ouvrant la voie à l'ère des jeux multijoueurs en ligne.",
+      "category": "inventions",
+      "date_used": "2026-12-15T03:16:36.319912"
     }
   ]
 }

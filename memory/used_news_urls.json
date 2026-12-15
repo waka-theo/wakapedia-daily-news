@@ -1,11 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://arstechnica.com/ai/2026/08/with-new-open-models-meta-pitches-another-reboot-of-its-struggling-ai-strategy/",
-      "title": "Meta relance sa stratégie IA avec de nouveaux modèles ouverts",
-      "date_used": "2026-08-11T07:18:22.116541"
-    },
-    {
       "url": "https://zdnet.fr/actualites/apres-windows-et-macos-chatgpt-arrive-enfin-sur-linux-499725.htm#xtor=RSS-1",
       "title": "ChatGPT arrive enfin sur Linux",
       "date_used": "2026-08-12T07:42:09.147862"
@@ -449,6 +444,11 @@
       "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
       "title": "Un robot de livraison métamorphe par Zoox",
       "date_used": "2026-12-12T00:13:44.674328"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "title": "Oracle se dit prêt pour l'IA jusqu'en 2030",
+      "date_used": "2026-12-15T03:16:11.137002"
     }
   ]
 }
